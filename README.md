@@ -42,7 +42,7 @@ A modern, responsive web application built with Next.js that provides comprehens
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/yourusername/github-analyzer.git
+   git clone https://github.com/shahrob/github-analyzer.git
    cd github-analyzer
    ```
 
